@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+<title>Lagoon frog</title>
+<g stroke="#27343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#51cbb8" d="M40 92C31 44 91 38 99 78Q110 76 121 78C131 38 188 44 180 92C213 121 191 175 155 177Q111 191 65 177C27 173 7 121 40 92Z"/>
+<path fill="#fff8dc" stroke="none" d="M54 157Q109 116 166 157Q157 179 110 180Q65 179 54 157Z"/>
+<ellipse cx="71" cy="88" rx="12" ry="15" fill="#27343b"/><circle cx="67" cy="82" r="5" fill="white" stroke="none"/><path d="M138 92q11 -17 22 0" fill="none"/>
+<g stroke="none" fill="#f57c81"><ellipse cx="58" cy="122" rx="14" ry="8"/><ellipse cx="162" cy="122" rx="14" ry="8"/></g>
+<path d="M96 124h28q-13 29-28 0Z" fill="#ff8b95"/>
+<path d="M47 170q16-20 34-4q8 9-2 18H51q-11-3-4-14Zm126 0q-16-20-34-4q-8 9 2 18h28q11-3 4-14Z" fill="#51cbb8"/>
+<g stroke-width="4"><g fill="#fff5d8"><ellipse cx="110" cy="31" rx="10" ry="16" transform="rotate(0 110 48)"/><ellipse cx="110" cy="31" rx="10" ry="16" transform="rotate(72 110 48)"/><ellipse cx="110" cy="31" rx="10" ry="16" transform="rotate(144 110 48)"/><ellipse cx="110" cy="31" rx="10" ry="16" transform="rotate(216 110 48)"/><ellipse cx="110" cy="31" rx="10" ry="16" transform="rotate(288 110 48)"/><circle cx="110" cy="48" r="11" fill="#ffc431"/></g></g>
+</g></svg>

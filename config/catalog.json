@@ -1,0 +1,196 @@
+{
+  "title": "奶蛙 (naiwa) catalog",
+  "collection": "Drop 001",
+  "drop": {
+    "id": "drop-001",
+    "status": "reservations_open",
+    "announcement": "Sticker & pin collection · Local demo only",
+    "announcementZh": "贴纸与徽章系列 · 仅限本地演示"
+  },
+  "currency": "CAD",
+  "pricingStatus": "Sample prices in CAD",
+  "emailDomains": [
+    "example.test"
+  ],
+  "pickupTerms": "Campus pickup location and dates are not yet confirmed. Reservations are free and nonbinding. Pay only when you collect your items.",
+  "limits": {
+    "stickersPerVariant": 3,
+    "stickersPerCustomer": 15,
+    "pinsPerCustomer": 5,
+    "unpaidCents": 3000
+  },
+  "pricing": {
+    "sticker": {
+      "unitCents": 200,
+      "bundles": [
+        {
+          "quantity": 3,
+          "cents": 500
+        }
+      ]
+    },
+    "pin": {
+      "unitCents": 400,
+      "bundles": [
+        {
+          "quantity": 2,
+          "cents": 700
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "id": "nw-00",
+      "name": "Mint",
+      "description": "Mint · No. 01 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "薄荷",
+      "descriptionZh": "池塘俱乐部系列第 01 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-01",
+      "name": "Peach",
+      "description": "Peach · No. 02 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#ed91ba",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "水蜜桃",
+      "descriptionZh": "池塘俱乐部系列第 02 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-02",
+      "name": "Cobalt",
+      "description": "Cobalt · No. 03 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#b49cde",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "钴蓝",
+      "descriptionZh": "池塘俱乐部系列第 03 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-03",
+      "name": "Buttercup",
+      "description": "Buttercup · No. 04 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#88bbed",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "金凤花",
+      "descriptionZh": "池塘俱乐部系列第 04 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-04",
+      "name": "Orchid",
+      "description": "Orchid · No. 05 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#67c8bd",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "兰花",
+      "descriptionZh": "池塘俱乐部系列第 05 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-05",
+      "name": "Matcha",
+      "description": "Matcha · No. 06 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#f5a763",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "抹茶",
+      "descriptionZh": "池塘俱乐部系列第 06 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-06",
+      "name": "Coral",
+      "description": "Coral · No. 07 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#83c876",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "珊瑚",
+      "descriptionZh": "池塘俱乐部系列第 07 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-07",
+      "name": "Sky",
+      "description": "Sky · No. 08 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#e7bd4b",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "天空",
+      "descriptionZh": "池塘俱乐部系列第 08 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-08",
+      "name": "Honey",
+      "description": "Honey · No. 09 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "蜂蜜",
+      "descriptionZh": "池塘俱乐部系列第 09 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-09",
+      "name": "Grape",
+      "description": "Grape · No. 10 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "葡萄",
+      "descriptionZh": "池塘俱乐部系列第 10 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-10",
+      "name": "Melon",
+      "description": "Melon · No. 11 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "蜜瓜",
+      "descriptionZh": "池塘俱乐部系列第 11 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-11",
+      "name": "Lagoon",
+      "description": "Lagoon · No. 12 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "泻湖",
+      "descriptionZh": "池塘俱乐部系列第 12 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-12",
+      "name": "Cherry",
+      "description": "Cherry · No. 13 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "樱桃",
+      "descriptionZh": "池塘俱乐部系列第 13 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-13",
+      "name": "Apricot",
+      "description": "Apricot · No. 14 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "杏子",
+      "descriptionZh": "池塘俱乐部系列第 14 款，可选贴纸或徽章。"
+    },
+    {
+      "id": "nw-14",
+      "name": "Lilac",
+      "description": "Lilac · No. 15 in the Pond Club collection. Available as a sticker or a button pin.",
+      "color": "#84cc74",
+      "sticker": true,
+      "pin": true,
+      "nameZh": "丁香",
+      "descriptionZh": "池塘俱乐部系列第 15 款，可选贴纸或徽章。"
+    }
+  ],
+  "pickupTermsZh": "校园取货地点和日期尚未确定。预订免费且不具有约束力，取货时付款。",
+  "pricingStatusZh": "演示价格（加元）"
+}

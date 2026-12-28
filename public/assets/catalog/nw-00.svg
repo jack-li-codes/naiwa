@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+<title>Mint frog</title>
+<g stroke="#27343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#72daa2" d="M40 92C31 44 91 38 99 78Q110 76 121 78C131 38 188 44 180 92C213 121 191 175 155 177Q111 191 65 177C27 173 7 121 40 92Z"/>
+<path fill="#fff8dc" stroke="none" d="M54 157Q109 116 166 157Q157 179 110 180Q65 179 54 157Z"/>
+<ellipse cx="71" cy="88" rx="12" ry="15" fill="#27343b"/><circle cx="67" cy="82" r="5" fill="white" stroke="none"/><ellipse cx="149" cy="88" rx="12" ry="15" fill="#27343b"/><circle cx="145" cy="82" r="5" fill="white" stroke="none"/>
+<g stroke="none" fill="#f57c81"><ellipse cx="58" cy="122" rx="14" ry="8"/><ellipse cx="162" cy="122" rx="14" ry="8"/></g>
+<path d="M91 123q19 21 38 0" fill="none"/>
+<path d="M47 170q16-20 34-4q8 9-2 18H51q-11-3-4-14Zm126 0q-16-20-34-4q-8 9 2 18h28q11-3 4-14Z" fill="#72daa2"/>
+<g stroke-width="4"><path fill="#57b96c" d="M110 75Q76 68 83 43Q109 45 110 67Q119 34 145 44Q140 70 110 75Z"/></g>
+</g></svg>

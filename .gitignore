@@ -1,0 +1,26 @@
+# Never commit runtime data, email or credentials.
+.env*
+.local/
+.venv/
+*.sqlite*
+*.db*
+*.eml
+*.mbox
+*.log
+*.dump
+*.csv
+*.zip
+*.gz
+*.pem
+*.key
+*.p12
+private/
+customer-data/
+backups/
+reservation-exports/
+outbox/
+secrets/
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
